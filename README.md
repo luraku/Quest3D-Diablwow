@@ -97,6 +97,7 @@ et la survie demandent des bases construites depuis les fichiers SQL d'AzerothCo
   [direct Twitch](docs/guides/direct.md).
 - [API des addons](docs/api-quest3d.md), [serveur local](quest3d-serveur/README.md),
   [launcher](quest3d-launcher/README.md).
+- [Feuille de route](docs/ROADMAP.md).
 - [Contribuer](CONTRIBUTING.md).
 
 ## Licence
@@ -132,6 +133,12 @@ Quest3D assemble des briques libres existantes ; sans elles, rien de tout ceci n
   (aucun code n'en est repris) ;
 - **Traduction** : [LibreTranslate](https://libretranslate.com) et les services compatibles ;
 - et à toutes celles et ceux qui testent, signalent et soutiennent le projet.
+
+## Feuille de route
+
+<p align="center"><a href="docs/ROADMAP.md"><img src="docs/roadmap/feuille-de-route.svg" alt="Feuille de route de Quest3D-Diablwow" width="100%" /></a></p>
+
+Le détail, avec les dates prévisionnelles : [docs/ROADMAP.md](docs/ROADMAP.md).
 
 <p align="center"><a href="https://buymeacoffee.com/luraku"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="48" /></a></p>
 

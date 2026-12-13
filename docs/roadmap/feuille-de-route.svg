@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1730"/>
+      <stop offset="0.55" stop-color="#1b2f55"/>
+      <stop offset="1" stop-color="#0a0f1c"/>
+    </linearGradient>
+    <linearGradient id="aube" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#f29a4e" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#f29a4e" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="or" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff1b8"/>
+      <stop offset="0.45" stop-color="#f2c14e"/>
+      <stop offset="1" stop-color="#a8701b"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f2c14e" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#f2c14e" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="ombre" x="-10%" y="-10%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.7"/>
+    </filter>
+  </defs>
+
+  <!-- Ciel, lueur d'aube et montagnes -->
+  <rect width="1200" height="640" fill="url(#ciel)"/>
+  <rect y="180" width="1200" height="160" fill="url(#aube)"/>
+  <g fill="#ffffff" opacity="0.7">
+    <circle cx="80" cy="40" r="1.2"/><circle cx="210" cy="95" r="1"/><circle cx="330" cy="30" r="1.4"/>
+    <circle cx="470" cy="75" r="1"/><circle cx="640" cy="25" r="1.2"/><circle cx="760" cy="85" r="1"/>
+    <circle cx="890" cy="35" r="1.3"/><circle cx="1010" cy="100" r="1"/><circle cx="1130" cy="55" r="1.2"/>
+  </g>
+  <path d="M0 330 L120 250 L190 290 L300 215 L390 280 L470 235 L560 295 L660 220 L760 280 L850 225 L950 285 L1040 235 L1200 300 L1200 640 L0 640 Z" fill="#14223f"/>
+  <path d="M0 360 L160 310 L280 345 L420 300 L560 350 L700 305 L860 350 L1000 310 L1200 350 L1200 640 L0 640 Z" fill="#0e182e"/>
+
+  <!-- Titre -->
+  <text x="600" y="58" text-anchor="middle" font-size="36" fill="url(#or)" filter="url(#ombre)" letter-spacing="5">QUEST3D-DIABLWOW</text>
+  <text x="600" y="88" text-anchor="middle" font-size="17" fill="#e9d9a8" letter-spacing="4">FEUILLE DE ROUTE</text>
+  <text x="600" y="110" text-anchor="middle" font-size="13" fill="#9fb4d8" font-style="italic">juillet 2026 · aujourd'hui · vers la 1.0</text>
+
+  <!-- Chemin -->
+  <path d="M80 300 L780 300" stroke="#e9d9a8" stroke-width="2" opacity="0.8"/>
+  <path d="M780 300 L1120 300" stroke="#e9d9a8" stroke-width="2" stroke-dasharray="8 7" opacity="0.6"/>
+
+  <g font-size="14" fill="#f4e7c0" text-anchor="middle">
+    <circle cx="80" cy="300" r="9" fill="url(#or)"/><text x="80" y="330">Été 2026</text>
+    <text x="80" y="348" font-size="12" fill="#b9c8e4">Fondations</text>
+    <circle cx="255" cy="300" r="9" fill="url(#or)"/><text x="255" y="330">Septembre</text>
+    <text x="255" y="348" font-size="12" fill="#b9c8e4">Interface d'origine</text>
+    <circle cx="430" cy="300" r="9" fill="url(#or)"/><text x="430" y="330">Octobre</text>
+    <text x="430" y="348" font-size="12" fill="#b9c8e4">Solo, launcher</text>
+    <circle cx="605" cy="300" r="9" fill="url(#or)"/><text x="605" y="330">Novembre</text>
+    <text x="605" y="348" font-size="12" fill="#b9c8e4">Android, survie</text>
+  </g>
+  <circle cx="780" cy="300" r="34" fill="url(#aura)"/>
+  <circle cx="780" cy="300" r="12" fill="#fff1b8" stroke="#f2c14e" stroke-width="3"/>
+  <text x="780" y="330" text-anchor="middle" font-size="15" fill="#fff1b8" font-weight="bold">Décembre</text>
+  <text x="780" y="348" text-anchor="middle" font-size="12" fill="#f2c14e">Diablwow · nous sommes ici</text>
+  <g font-size="14" fill="#c9d6ee" text-anchor="middle">
+    <circle cx="950" cy="300" r="8" fill="#0e182e" stroke="#9fb4d8" stroke-width="2"/><text x="950" y="330">Janvier 2027</text>
+    <text x="950" y="348" font-size="12" fill="#8ea3c8">0.95 · prévu</text>
+    <circle cx="1120" cy="300" r="10" fill="#0e182e" stroke="#f2c14e" stroke-width="2"/><text x="1120" y="330">Fév.–mars 2027</text>
+    <text x="1120" y="348" font-size="12" fill="#8ea3c8">1.0 · prévu</text>
+  </g>
+
+  <!-- Encadres -->
+  <g filter="url(#ombre)">
+    <rect x="40" y="385" width="360" height="200" rx="10" fill="#0b1426" stroke="#f2c14e" stroke-opacity="0.7"/>
+    <rect x="420" y="385" width="360" height="200" rx="10" fill="#0b1426" stroke="#9fb4d8" stroke-opacity="0.7"/>
+    <rect x="800" y="385" width="360" height="200" rx="10" fill="#0b1426" stroke="#9fb4d8" stroke-opacity="0.7"/>
+  </g>
+  <text x="58" y="412" font-size="16" fill="#f2c14e">Décembre 2026 · fait</text>
+  <g font-size="13" fill="#e6ecf7">
+    <text x="58" y="438">◆ Vue du dessus façon Diablo</text>
+    <text x="58" y="461">◆ Deux joueurs, caméra commune</text>
+    <text x="58" y="484">◆ Survie jouable au doigt (Android)</text>
+    <text x="58" y="507">◆ Création de personnage fidèle</text>
+    <text x="58" y="530">◆ Direct Twitch, ciel de l'aube</text>
+    <text x="58" y="553">◆ Première publication libre (AGPL)</text>
+  </g>
+  <text x="438" y="412" font-size="16" fill="#c9d6ee">Janvier 2027 · 0.95 « Le Rassemblement »</text>
+  <g font-size="13" fill="#e6ecf7">
+    <text x="438" y="438">◆ Groupes, raids, guildes, hôtel des ventes,</text>
+    <text x="454" y="456">courrier vérifiés sur AzerothCore</text>
+    <text x="438" y="479">◆ Champs de bataille et arènes</text>
+    <text x="438" y="502">◆ Combat plus fidèle, menu des objets</text>
+    <text x="438" y="525">◆ Navigateur : jeu dans Chrome</text>
+    <text x="438" y="548">◆ Survie : murs des continents, affixes</text>
+  </g>
+  <text x="818" y="412" font-size="16" fill="#c9d6ee">Fév.–mars 2027 · 1.0 « L'Aube »</text>
+  <g font-size="13" fill="#e6ecf7">
+    <text x="818" y="438">◆ Paquets prêts à installer : Windows,</text>
+    <text x="834" y="456">macOS, Linux, APK Android</text>
+    <text x="818" y="479">◆ Installateur complet</text>
+    <text x="818" y="502">◆ Steam Deck : manette et interface</text>
+    <text x="818" y="525">◆ Interface d'origine seule (Lua)</text>
+    <text x="818" y="548">◆ Intégration continue sur 3 systèmes</text>
+  </g>
+
+  <g font-size="12" fill="#9fb4d8">
+    <text x="600" y="618" text-anchor="middle">Dates prévisionnelles, susceptibles d'évoluer · mise à jour du 13 décembre 2026</text>
+  </g>
+</svg>
