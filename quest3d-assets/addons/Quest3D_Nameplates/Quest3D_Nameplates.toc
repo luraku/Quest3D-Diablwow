@@ -1,0 +1,4 @@
+## Interface: 30300
+## Title: Quest3D Nameplates
+## Notes: Mode « texture » des plaques de nom (quest3dNameplateMode = 1), TSK-692.
+Quest3D_Nameplates.lua

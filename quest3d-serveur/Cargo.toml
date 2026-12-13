@@ -1,0 +1,19 @@
+[package]
+name = "quest3d-serveur"
+version = "0.1.0"
+edition = "2021"
+description = "Serveur local 3.3.5a minimal pour jouer hors ligne (TSK-984)"
+
+[dependencies]
+quest3d-net = { path = "../quest3d-net" }
+quest3d-combat = { path = "../quest3d-combat" }
+# TSK-1063 : sorts du joueur lus dans les tables du client (Spell.dbc).
+quest3d-mpq = { path = "../quest3d-mpq" }
+# TSK-1425 : decodeurs de formats.
+quest3d-formats = { path = "../quest3d-formats" }
+sha1 = "0.11.0"
+rand = "0.10.2"
+num-bigint = "0.4"
+rusqlite = { version = "0.39", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

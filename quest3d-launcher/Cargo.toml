@@ -1,0 +1,22 @@
+[package]
+name = "quest3d-launcher"
+version = "0.1.0"
+edition = "2021"
+description = "Launcher Quest3D : reglages classes, profils, lancement du client et du serveur local (TSK-988)"
+
+[features]
+default = []
+
+[dependencies]
+eframe = { version = "0.31", default-features = false, features = ["glow", "default_fonts", "x11", "wayland"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+dirs = "5"
+# TSK-1160 : carte detectee par le client (socle.json).
+quest3d-socle = { path = "../quest3d-socle" }
+# TSK-1010 : onglet GenAssets (generateur d'assets de TSK-1009).
+quest3d-assets = { path = "../quest3d-assets", features = ["encodeur"] }
+# Boite de dialogue de fichiers (portail xdg sous Linux, natif ailleurs).
+# TSK-1048 : captures du lanceur (QUEST3D_LAUNCHER_CAPTURE), en PNG.
+image = { version = "0.25", default-features = false, features = ["png"] }
+rfd = { version = "0.15", default-features = false, features = ["xdg-portal", "async-std"] }

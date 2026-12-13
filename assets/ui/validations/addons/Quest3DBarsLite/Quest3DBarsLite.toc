@@ -1,0 +1,9 @@
+## Interface: 30300
+## Title: Quest3D BarsLite
+## Notes: Addon type « barres et options » sans bibliotheque : cadres crees en Lua avec gabarits, OnUpdate cadence, SavedVariablesPerCharacter, commande /q3bars, StaticPopup, menu deroulant, filtre de messages du chat, panneau d'options.
+## Author: Quest3D
+## Version: 1.0
+## SavedVariablesPerCharacter: Quest3DBarsLiteChar
+## OptionalDeps: LibStub
+## X-Category: Action Bars
+Quest3DBarsLite.lua

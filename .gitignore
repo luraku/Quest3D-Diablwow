@@ -1,0 +1,18 @@
+/target
+/target-*/
+.DS_Store
+._*
+logs/
+screenshots/
+WTF/
+assets/world_cache.db
+assets/world_cache.db-shm
+assets/world_cache.db-wal
+# Temoin d'integrite VFX, local a la machine.
+.integrity-ok
+assets/vfx/*/generations/*/png-cache/
+# Le XML de l'addon de validation est compile a la volee par le portage Rust.
+assets/ui/validations/addons/**/*.xml.lua
+__pycache__/
+# Bases de la survie et du solo, construites depuis AzerothCore (scripts/importer_acore.py) : jamais versionnees.
+tests_data/acore/*.sqlite

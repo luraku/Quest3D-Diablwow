@@ -1,0 +1,6 @@
+# Échanges PC <-> Mac (2026-12-01) : le même dossier est manipulé par un git Windows et par le git
+# de WSL, avec des réglages de fin de ligne différents (core.autocrlf). Les preuves archivées sont
+# gardées octet pour octet : aucune conversion de fin de ligne, donc plus de fichiers qui paraissent
+# modifiés sans l'être.
+/docs/audits/** -text
+/assets/ui/audits/** -text

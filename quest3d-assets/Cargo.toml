@@ -1,0 +1,45 @@
+[package]
+name = "quest3d-assets"
+version = "0.1.0"
+edition = "2021"
+description = "TSK-1009 : generateur des assets derives du client (interface, polices, modeles, VFX), depuis ses MPQ."
+
+[dependencies]
+# TSK-1202 : fichiers, environnement et horloge du bureau (std) ou du navigateur.
+quest3d-plateforme = { path = "../quest3d-plateforme" }
+quest3d-mpq = { path = "../quest3d-mpq" }
+# TSK-1425 : decodeurs de formats.
+quest3d-formats = { path = "../quest3d-formats" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10.9"
+# TSK-1009 etape 2 : compilateur FrameXML (portage Rust de TSK-930) et correctifs des retouches.
+quest3d-lua = { path = "../quest3d-lua", default-features = false }
+diffy = "0.4"
+# TSK-1009 etape 5 : textures des effets en PNG (reduction Lanczos, encodage).
+# TSK-1009 etape 6 : amorces lues dans une base AzerothCore importee (scripts/importer_acore.py).
+rusqlite = { version = "0.39", features = ["bundled"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+# TSK-1166 : encodeur BC7 (C++, ISPC precompile) pour l'etape `textures` ; hors du client et d'Android.
+ctt = { version = "0.6", default-features = false, features = ["encoder-bc7enc", "ispc-prebuilt"], optional = true }
+
+[features]
+encodeur = ["dep:ctt"]
+
+[[bin]]
+name = "quest3d-assets"
+required-features = ["encodeur"]
+path = "src/bin/quest3d-assets.rs"
+
+[dev-dependencies]
+# TSK-1009 etape 5 : le jeu d'effets produit se relit par le chargeur du client.
+quest3d-vfx = { path = "../quest3d-vfx" }
+
+# TSK-1202 : essai wasm de la zero extraction (cdylib, lance par Node).
+[target.'cfg(target_arch = "wasm32")'.dev-dependencies]
+wasm-bindgen = "0.2"
+web-time = "1.1"
+
+[[example]]
+name = "wasm_zero_extraction"
+crate-type = ["cdylib"]

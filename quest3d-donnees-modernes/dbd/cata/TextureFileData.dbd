@@ -1,0 +1,10 @@
+COLUMNS
+int ID
+int UsageType
+int MaterialResourcesID
+
+BUILD 4.4.2.60895
+LAYOUT 50299C02
+$id$FileDataID<32>
+UsageType<u8>
+$relation$MaterialResourcesID<32>

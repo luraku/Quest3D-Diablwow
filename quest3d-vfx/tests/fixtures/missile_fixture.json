@@ -1,0 +1,44 @@
+{
+ "manifest": {
+  "schema_version": 2,
+  "source": "fixture",
+  "data_dir": "",
+  "spell_count": 1,
+  "model_count": 1
+ },
+ "spells": {
+  "133": {
+   "name": "Test Missile Spell (Fireball)",
+   "school_mask": 4,
+   "visual_id": 133,
+   "precast": [],
+   "cast": [],
+   "impact": [],
+   "missile": "Spells\\test_missile_effect.m2"
+  }
+ },
+ "models": {
+  "Spells\\test_missile_effect.m2": {
+   "version": 1,
+   "particle_emitters": [
+    {
+     "particle_id": 1,
+     "bone": 0,
+     "texture_path": "Spells\\Glow_Orange.blp",
+     "blending_type": 3,
+     "emitter_type": 1,
+     "position": [0.0, 0.0, 0.0],
+     "color_keys": [[1.0, 0.5, 0.1]],
+     "alpha_keys": [1.0, 0.0],
+     "color_times": [0, 1000],
+     "alpha_times": [0, 1000],
+     "scale_keys": [0.4, 0.1],
+     "scale_times": [0, 1000],
+     "emission_rate": [25.0],
+     "lifespan": [1.2]
+    }
+   ],
+   "ribbon_emitters": []
+  }
+ }
+}

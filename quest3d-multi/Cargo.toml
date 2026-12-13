@@ -1,0 +1,17 @@
+[package]
+name = "quest3d-multi"
+version = "0.1.0"
+edition = "2021"
+description = "Multi-joueur local (ecran partage, TSK-991 / TSK-751) : partage de la fenetre, souris du joueur 1 dans sa moitie, union du monde des deux joueurs, routage et HUD du joueur 2 ; plus tard l'interface FrameXML du joueur 2. Ne depend pas du binaire."
+
+# Decision de l'utilisateur du 2026-12-02 (« multi c'est a part ») : le code propre au multi-joueur local vit ici,
+# jamais dans un crate commun (quest3d-gui, quest3d-net...), quitte a dupliquer. Ce crate lit les crates communs
+# sans les modifier.
+[dependencies]
+# Memes features que quest3d-gui : aucune unification nouvelle dans l'arbre du client.
+bevy = { version = "0.20", features = ["serialize", "tga"] }
+quest3d-gui = { path = "../quest3d-gui" }
+quest3d-net = { path = "../quest3d-net" }
+# TSK-991 etape 7 : decodage BLP des textures de l'interface du joueur 2 (copie du rendu de quest3d-gui, qui
+# l'utilise deja : aucune dependance nouvelle dans l'arbre du client).
+quest3d-formats = { path = "../quest3d-formats" }

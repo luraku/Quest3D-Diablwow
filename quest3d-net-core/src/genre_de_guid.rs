@@ -1,0 +1,106 @@
+//! TSK-1003 -- `HighGuid` du protocole moderne (`ObjectGuid.h` de TrinityCore `cata_classic`),
+//! genere par `scripts/opcodes_moderne.py` : les six bits hauts d'un GUID de 128 bits.
+
+pub const NULL: u8 = 0;
+pub const UNIQ: u8 = 1;
+pub const PLAYER: u8 = 2;
+pub const ITEM: u8 = 3;
+pub const WORLD_TRANSACTION: u8 = 4;
+pub const TRANSPORT: u8 = 6;
+pub const CONVERSATION: u8 = 7;
+pub const CREATURE: u8 = 8;
+pub const VEHICLE: u8 = 9;
+pub const PET: u8 = 10;
+pub const GAME_OBJECT: u8 = 11;
+pub const DYNAMIC_OBJECT: u8 = 12;
+pub const AREA_TRIGGER: u8 = 13;
+pub const CORPSE: u8 = 14;
+pub const LOOT_OBJECT: u8 = 15;
+pub const SCENE_OBJECT: u8 = 16;
+pub const SCENARIO: u8 = 17;
+pub const A_I_GROUP: u8 = 18;
+pub const DYNAMIC_DOOR: u8 = 19;
+pub const VIGNETTE: u8 = 21;
+pub const CALL_FOR_HELP: u8 = 22;
+pub const A_I_RESOURCE: u8 = 23;
+pub const A_I_LOCK: u8 = 24;
+pub const A_I_LOCK_TICKET: u8 = 25;
+pub const CHAT_CHANNEL: u8 = 26;
+pub const PARTY: u8 = 27;
+pub const GUILD: u8 = 28;
+pub const WOW_ACCOUNT: u8 = 29;
+pub const B_NET_ACCOUNT: u8 = 30;
+pub const G_M_TASK: u8 = 31;
+pub const RAID_GROUP: u8 = 33;
+pub const SPELL: u8 = 34;
+pub const MAIL: u8 = 35;
+pub const USER_ROUTER: u8 = 39;
+pub const P_V_P_QUEUE_GROUP: u8 = 40;
+pub const USER_CLIENT: u8 = 41;
+pub const UNIQ_USER_CLIENT: u8 = 43;
+pub const BATTLE_PET: u8 = 44;
+pub const COMMERCE_OBJ: u8 = 45;
+pub const CLIENT_SESSION: u8 = 46;
+pub const CAST: u8 = 47;
+pub const CLIENT_CONNECTION: u8 = 48;
+pub const CLUB_FINDER: u8 = 49;
+pub const TOOLS_CLIENT: u8 = 50;
+pub const WORLD_LAYER: u8 = 51;
+pub const ARENA_TEAM: u8 = 52;
+pub const L_M_M_PARTY: u8 = 53;
+pub const L_M_M_LOBBY: u8 = 54;
+
+/// Le nom TrinityCore d'un genre, pour les journaux.
+pub fn nom(genre: u8) -> &'static str {
+    match genre {
+        0 => "Null",
+        1 => "Uniq",
+        2 => "Player",
+        3 => "Item",
+        4 => "WorldTransaction",
+        6 => "Transport",
+        7 => "Conversation",
+        8 => "Creature",
+        9 => "Vehicle",
+        10 => "Pet",
+        11 => "GameObject",
+        12 => "DynamicObject",
+        13 => "AreaTrigger",
+        14 => "Corpse",
+        15 => "LootObject",
+        16 => "SceneObject",
+        17 => "Scenario",
+        18 => "AIGroup",
+        19 => "DynamicDoor",
+        21 => "Vignette",
+        22 => "CallForHelp",
+        23 => "AIResource",
+        24 => "AILock",
+        25 => "AILockTicket",
+        26 => "ChatChannel",
+        27 => "Party",
+        28 => "Guild",
+        29 => "WowAccount",
+        30 => "BNetAccount",
+        31 => "GMTask",
+        33 => "RaidGroup",
+        34 => "Spell",
+        35 => "Mail",
+        39 => "UserRouter",
+        40 => "PVPQueueGroup",
+        41 => "UserClient",
+        43 => "UniqUserClient",
+        44 => "BattlePet",
+        45 => "CommerceObj",
+        46 => "ClientSession",
+        47 => "Cast",
+        48 => "ClientConnection",
+        49 => "ClubFinder",
+        50 => "ToolsClient",
+        51 => "WorldLayer",
+        52 => "ArenaTeam",
+        53 => "LMMParty",
+        54 => "LMMLobby",
+        _ => "?",
+    }
+}

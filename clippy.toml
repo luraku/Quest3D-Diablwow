@@ -1,0 +1,3 @@
+# TSK-1417 : clippy suit la version minimale de Rust du projet (bevy_hanabi 0.20 exige 1.97.1,
+# chaine Homebrew du Mac) : aucune suggestion ne doit exiger une version plus recente.
+msrv = "1.97.1"

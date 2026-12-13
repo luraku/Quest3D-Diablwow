@@ -1,0 +1,4 @@
+## Interface: 30300
+## Title: Quest3D Options
+## Notes: Reglages propres a Quest3D (TSK-693), batis depuis Quest3D_GetFeatureCvars().
+Quest3D_Options.lua

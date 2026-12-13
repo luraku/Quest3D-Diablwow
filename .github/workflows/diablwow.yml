@@ -1,0 +1,52 @@
+# Les trois cibles (bureau, Android, web), puis les tests sans client WoW : ceux qui lisent le client
+# s'ignorent d'eux-memes (QUEST3D_MPQ_CLIENT absent).
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+# Jeton du workflow en lecture seule : une demande de fusion ne peut rien ecrire dans le depot.
+permissions:
+  contents: read
+
+jobs:
+  bureau:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dependances systeme de Bevy
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libasound2-dev libudev-dev libwayland-dev libxkbcommon-dev pkg-config
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo build --release --bin quest3d
+      - run: cargo test --release --bin quest3d
+
+  android:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-linux-android
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo install cargo-ndk --locked
+      - name: Check Android (arm64-v8a ; NDK de l'image ubuntu-latest)
+        run: cargo ndk -t arm64-v8a -P 30 check --lib --no-default-features --features mobile
+
+  web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends clang llvm
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+      - uses: Swatinem/rust-cache@v2
+      - name: Check wasm32 (Lua et SQLite compiles par clang)
+        env:
+          CC_wasm32_unknown_unknown: clang
+          AR_wasm32_unknown_unknown: llvm-ar
+          CARGO_TARGET_WASM32_UNKNOWN_UNKNOWN_RUSTFLAGS: --cfg getrandom_backend="wasm_js"
+        run: cargo check --bin quest3d --target wasm32-unknown-unknown --no-default-features --features mobile

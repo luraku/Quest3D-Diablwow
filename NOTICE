@@ -1,0 +1,25 @@
+Quest3D-Diablwow
+Copyright (C) 2026 Luraku
+
+Ce programme est un logiciel libre, distribue sous la licence GNU Affero General Public License,
+version 3 (fichier LICENSE). Il est fourni sans aucune garantie.
+
+Avertissement
+-------------
+Quest3D-Diablwow est un client non officiel, non affilie a Blizzard Entertainment. World of Warcraft
+est une marque de Blizzard Entertainment. Aucun contenu du jeu n'est fourni : il faut son propre
+client World of Warcraft 3.3.5a, et un serveur (par exemple AzerothCore, ou la partie solo integree).
+
+Credits
+-------
+Quest3D-Diablwow assemble des briques libres existantes, en particulier :
+- Bevy (moteur de jeu, MIT ou Apache-2.0) et l'ecosysteme Rust (dependances : THIRD-PARTY.md) ;
+- bevy_hanabi (particules, MIT ou Apache-2.0) et Lua 5.1 par lua-src (MIT), copies corrigees dans vendor/ ;
+- AzerothCore (GPL-2.0 ou ulterieure) : les bases de la partie solo et de la survie sont construites chez
+  le joueur depuis ses fichiers SQL (scripts/importer_acore.py) ; aucune donnee n'est publiee ici ;
+- AzerothCore sert aussi de reference pour les formats du protocole (paquets, authentification SRP6, champs
+  des objets), avec les RFC 2104, 2945 et 5054 ; les commentaires du code citent la fonction suivie ;
+- WoWee (client de reference) : consulte comme reference de comportement ; aucun code n'en est repris (les
+  parties autrefois portees ont ete reecrites depuis les sources ci-dessus) ;
+- wow.export (MIT) et le wiki wowdev (documentation des formats de fichiers) ;
+- WoWDBDefs (wowdev, CC BY-SA 4.0) : schemas DB2 de quest3d-donnees-modernes/dbd/.

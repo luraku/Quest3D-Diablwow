@@ -1,0 +1,8 @@
+[package]
+name = "quest3d-net-core"
+version = "0.1.0"
+edition = "2021"
+description = "TSK-1003 : ce que les protocoles 3.3.5 et modernes partagent : paquet, bits, GUID 128 bits."
+
+[dependencies]
+tracing = "0.1"

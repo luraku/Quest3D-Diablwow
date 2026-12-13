@@ -1,0 +1,27 @@
+COLUMNS
+locstring Name_lang
+int ID
+int SecondaryID
+int Flags
+int<ChrModel::ID> ChrModelID
+int OrderIndex
+int ChrCustomizationCategoryID
+int OptionType
+float BarberShopCostModifier
+int<ChrCustomization::ID> ChrCustomizationID
+int<ChrCustomizationReq::ID> ChrCustomizationReqID
+int SecondaryOrderIndex
+
+BUILD 4.4.2.60895
+Name_lang
+$id$ID<32>
+SecondaryID<16>
+Flags<32>
+ChrModelID<32>
+OrderIndex<32>
+ChrCustomizationCategoryID<32>
+OptionType<32>
+BarberShopCostModifier
+ChrCustomizationID<32>
+ChrCustomizationReqID<32>
+SecondaryOrderIndex<32>

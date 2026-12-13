@@ -1,0 +1,16 @@
+[package]
+name = "quest3d-casc"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+flate2 = "1"
+dirs = "5"
+
+# TSK-1202 : le CDN (HTTP par ureq) n'existe pas dans le navigateur ; le jeu ne s'en sert pas.
+[target.'cfg(not(target_arch = "wasm32"))'.dependencies]
+ureq = { version = "2.10", features = ["tls"] }
+
+[dev-dependencies]
+# TSK-1228 : les tests relisent les DB2 du client avec le lecteur WDC de quest3d-formats (TSK-1425, ex-quest3d-mpq ; cycle permis en dev).
+quest3d-formats = { path = "../quest3d-formats" }

@@ -1,0 +1,11 @@
+[package]
+name = "quest3d-vue-dessus"
+version = "0.1.0"
+edition = "2021"
+description = "Vue du dessus facon Diablo (TSK-1439, DEC-050) : ressource, pose de camera, occultants, detection d'interieur, preregleur. Fonctions pures, ne depend pas du binaire."
+
+# DEC-050 : le code propre a la vue du dessus vit ici ; aucun crate commun n'est modifie. Le binaire
+# (`src/vue_dessus.rs`) garde le branchement a l'application.
+[dependencies]
+# Memes features que quest3d-multi et quest3d-gui : aucune unification nouvelle dans l'arbre du client.
+bevy = { version = "0.20", features = ["serialize", "tga"] }

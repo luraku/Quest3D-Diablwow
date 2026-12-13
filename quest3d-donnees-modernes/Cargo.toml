@@ -1,0 +1,13 @@
+[package]
+name = "quest3d-donnees-modernes"
+version = "0.1.0"
+edition = "2021"
+description = "TSK-1307 : socle d'un client moderne (CASC) commun a WotLK et Cata : lecture par nom ou FileDataID, tuiles par MAID, index d'interface, personnages HD (Forever). Les tables propres a un client (DBC fabriques) se branchent par le trait Tables."
+
+[dependencies]
+quest3d-mpq = { path = "../quest3d-mpq" }
+# TSK-1425 : decodeurs de formats.
+quest3d-formats = { path = "../quest3d-formats" }
+quest3d-casc = { path = "../quest3d-casc" }
+# Composition des textures des personnages HD (meme version que quest3d-mpq).
+image = { version = "0.25", default-features = false, features = ["png", "tga"] }

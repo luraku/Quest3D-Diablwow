@@ -1,0 +1,27 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/">
+  <Frame name="Quest3DValidationCadre" parent="UIParent" frameStrata="HIGH" movable="true" enableMouse="true">
+    <Size x="220" y="60"/>
+    <Anchors>
+      <Anchor point="TOP" relativeTo="UIParent" relativePoint="TOP" x="0" y="-40"/>
+    </Anchors>
+    <Backdrop bgFile="Interface\DialogFrame\UI-DialogBox-Background" edgeFile="Interface\DialogFrame\UI-DialogBox-Border" tile="true">
+      <BackgroundInsets><AbsInset left="11" right="12" top="12" bottom="11"/></BackgroundInsets>
+      <TileSize><AbsValue val="32"/></TileSize>
+      <EdgeSize><AbsValue val="32"/></EdgeSize>
+    </Backdrop>
+    <Layers>
+      <Layer level="OVERLAY">
+        <FontString name="$parentTitre" inherits="GameFontNormal" text="Quest3D Validation">
+          <Anchors><Anchor point="TOP" x="0" y="-14"/></Anchors>
+        </FontString>
+        <FontString name="$parentEtat" inherits="GameFontHighlightSmall" text="en attente...">
+          <Anchors><Anchor point="BOTTOM" x="0" y="14"/></Anchors>
+        </FontString>
+      </Layer>
+    </Layers>
+    <Scripts>
+      <OnLoad>Quest3DValidation_OnLoad(self)</OnLoad>
+      <OnEvent>Quest3DValidation_OnEvent(self, event, ...)</OnEvent>
+    </Scripts>
+  </Frame>
+</Ui>

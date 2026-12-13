@@ -1,0 +1,9 @@
+COLUMNS
+int ID
+int ChrModelTextureTargetID?
+int<TextureFileData::MaterialResourcesID> MaterialResourcesID
+
+BUILD 4.4.2.60895
+$id$ID<32>
+ChrModelTextureTargetID<32>
+MaterialResourcesID<32>

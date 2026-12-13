@@ -1,0 +1,9 @@
+## Interface: 30300
+## Title: Quest3D Validation
+## Notes: Addon tiers de validation (TSK-933) : charge par le chargeur d'addons, XML compile par le portage Rust, SavedVariables ecrites a la deconnexion.
+## Author: Quest3D
+## Version: 1.0
+## SavedVariables: Quest3DValidation_Etat
+## X-Website: https://github.com/luraku/Quest3D
+Quest3DValidation.lua
+Quest3DValidation.xml

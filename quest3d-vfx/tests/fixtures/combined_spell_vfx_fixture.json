@@ -1,0 +1,58 @@
+{
+ "manifest": {
+  "schema_version": 2,
+  "source": "fixture",
+  "data_dir": "",
+  "spell_count": 1,
+  "model_count": 1
+ },
+ "spells": {
+  "99999": {
+   "name": "Test Combined VFX Spell",
+   "school_mask": 32,
+   "visual_id": 99,
+   "precast": [],
+   "cast": [],
+   "impact": ["Spells\\test_combined_effect.m2"]
+  }
+ },
+ "models": {
+  "Spells\\test_combined_effect.m2": {
+   "version": 1,
+   "particle_emitters": [
+    {
+     "particle_id": 1,
+     "bone": 0,
+     "texture_path": "Spells\\Glow_Yellow.blp",
+     "blending_type": 3,
+     "emitter_type": 1,
+     "position": [0.0, 0.0, 0.0],
+     "color_keys": [[1.0, 0.9, 0.2]],
+     "alpha_keys": [1.0, 0.0],
+     "color_times": [0, 1000],
+     "alpha_times": [0, 1000],
+     "scale_keys": [0.4, 0.1],
+     "scale_times": [0, 1000],
+     "emission_rate": [25.0],
+     "lifespan": [1.2]
+    }
+   ],
+   "ribbon_emitters": [
+    {
+     "ribbon_id": 1,
+     "bone": 1,
+     "texture_path": "Spells\\Ribbon_Fire.blp",
+     "position": [0.0, 0.5, 0.0],
+     "color_keys": [[1.0, 0.4, 0.1], [0.8, 0.1, 0.0]],
+     "alpha_keys": [1.0, 0.0],
+     "color_times": [0, 600],
+     "alpha_times": [0, 600],
+     "height_above": [0.2],
+     "height_below": [0.2],
+     "edges_per_second": 20.0,
+     "edge_lifetime": 0.6
+    }
+   ]
+  }
+ }
+}

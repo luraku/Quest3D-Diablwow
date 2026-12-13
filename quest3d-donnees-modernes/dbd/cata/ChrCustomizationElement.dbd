@@ -1,0 +1,31 @@
+COLUMNS
+int ID
+int<ChrCustomizationChoice::ID> ChrCustomizationChoiceID?
+int<ChrCustomizationChoice::ID> RelatedChrCustomizationChoiceID?
+int<ChrCustomizationGeoset::ID> ChrCustomizationGeosetID?
+int<ChrCustomizationSkinnedModel::ID> ChrCustomizationSkinnedModelID?
+int<ChrCustomizationMaterial::ID> ChrCustomizationMaterialID?
+int<ChrCustomizationBoneSet::ID> ChrCustomizationBoneSetID?
+int<ChrCustomizationCondModel::ID> ChrCustomizationCondModelID?
+int<ChrCustomizationDisplayInfo::ID> ChrCustomizationDisplayInfoID?
+int<ChrCustItemGeoModify::ID> ChrCustItemGeoModifyID
+int<ChrCustomizationVoice::ID> ChrCustomizationVoiceID?
+int<AnimKit::ID> AnimKitID?
+int<ParticleColor::ID> ParticleColorID?
+int<ChrCustGeoComponentLink::ID> ChrCustGeoComponentLinkID?
+
+BUILD 4.4.2.60895
+$id$ID<32>
+ChrCustomizationChoiceID<32>
+RelatedChrCustomizationChoiceID<32>
+ChrCustomizationGeosetID<32>
+ChrCustomizationSkinnedModelID<32>
+ChrCustomizationMaterialID<32>
+ChrCustomizationBoneSetID<32>
+ChrCustomizationCondModelID<32>
+ChrCustomizationDisplayInfoID<32>
+ChrCustItemGeoModifyID<32>
+ChrCustomizationVoiceID<32>
+AnimKitID<32>
+ParticleColorID<32>
+ChrCustGeoComponentLinkID<32>

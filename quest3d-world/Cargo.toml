@@ -1,0 +1,10 @@
+[package]
+name = "quest3d-world"
+version = "0.1.0"
+edition = "2021"
+description = "Maths de coordonnées et de placement du monde WoW 3.3.5a, agnostique de moteur de rendu (Bevy/Three.js/Babylon.js)"
+
+[dependencies]
+# TSK-1425 : decodeurs de formats (ex-quest3d-mpq).
+quest3d-formats = { path = "../quest3d-formats" }
+glam = "0.33"

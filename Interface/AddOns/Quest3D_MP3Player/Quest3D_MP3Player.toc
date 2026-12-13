@@ -1,0 +1,8 @@
+## Interface: 30300
+## Title: Quest3D MP3 Player
+## Notes: Lecteur de musique MP3 immersif 100% Lua pour Quest3D
+## Author: Antigravity & Quest3D Team
+## Version: 1.0.0
+## SavedVariables: Quest3D_MP3PlayerDB
+
+Quest3D_MP3Player.lua

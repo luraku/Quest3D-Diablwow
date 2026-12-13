@@ -1,0 +1,16 @@
+# Rust
+target/
+Cargo.lock
+
+# Local configs
+.*
+
+# Perf
+profiling/
+*.cap
+perf.data
+perf.data.old
+
+# Other
+ignore/
+media/

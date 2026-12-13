@@ -1,0 +1,36 @@
+{
+ "manifest": {
+  "schema_version": 2,
+  "source": "fixture",
+  "data_dir": "",
+  "spell_count": 1,
+  "model_count": 3
+ },
+ "spells": {
+  "12345": {
+   "name": "Test Multi-Slot Spell",
+   "school_mask": 1,
+   "visual_id": 1,
+   "precast": ["Spells\\test_lefthand.m2", "Spells\\test_righthand.m2"],
+   "cast": ["Spells\\test_cast.m2"],
+   "impact": []
+  }
+ },
+ "models": {
+  "Spells\\test_lefthand.m2": {
+   "version": 1,
+   "particle_emitters": [{"blending_type": 0, "emitter_type": 1, "position": [0.0, 0.0, 0.0]}],
+   "ribbon_emitters": []
+  },
+  "Spells\\test_righthand.m2": {
+   "version": 1,
+   "particle_emitters": [{"blending_type": 0, "emitter_type": 1, "position": [0.0, 0.0, 0.0]}],
+   "ribbon_emitters": []
+  },
+  "Spells\\test_cast.m2": {
+   "version": 1,
+   "particle_emitters": [{"blending_type": 0, "emitter_type": 1, "position": [0.0, 0.0, 0.0]}],
+   "ribbon_emitters": []
+  }
+ }
+}

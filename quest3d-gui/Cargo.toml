@@ -1,0 +1,17 @@
+[package]
+name = "quest3d-gui"
+version = "0.1.0"
+edition = "2021"
+description = "Moteur de layout FrameXML (parseur XML, templates virtuels, solveur d'ancres topologique, arbre de widgets) et pipeline de rendu 2D Bevy (Tier 2, TSK-440)"
+
+[dependencies]
+# TSK-1202 : fichiers, environnement et horloge du bureau (std) ou du navigateur.
+quest3d-plateforme = { path = "../quest3d-plateforme" }
+bevy = { version = "0.20", features = ["serialize", "tga"] }
+# TSK-1425 : decodeurs de formats (BLP).
+quest3d-formats = { path = "../quest3d-formats" }
+quick-xml = "0.37"
+
+[dev-dependencies]
+# TSK-1425 : `quest3d_mpq::wow` (chemins des tests).
+quest3d-mpq = { path = "../quest3d-mpq" }

@@ -1,0 +1,97 @@
+<Bindings>
+	<!-- TSK-694 : commandes propres a Quest3D, en-tete QUEST3D. Le corps passe la frappe au moteur. -->
+	<Binding name="QUEST3D_CYCLE_CAMERA" header="QUEST3D">
+		Quest3D_Action("CycleCameraMode", keystate);
+	</Binding>
+	<Binding name="QUEST3D_TOGGLE_TACTICAL">
+		Quest3D_Action("ToggleTacticalDrone", keystate);
+	</Binding>
+	<Binding name="QUEST3D_NAMEPLATE_MODE">
+		SetCVar("quest3dNameplateMode", ((tonumber(GetCVar("quest3dNameplateMode")) or 0) + 1) % 3)
+	</Binding>
+	<Binding name="QUEST3D_QUEST_TRACKER">
+		Quest3D_Action("ToggleQuestTracker", keystate);
+	</Binding>
+	<Binding name="QUEST3D_COMBAT_LOG">
+		Quest3D_Action("ToggleCombatLog", keystate);
+	</Binding>
+	<Binding name="QUEST3D_AURAS">
+		Quest3D_Action("ToggleAuras", keystate);
+	</Binding>
+	<Binding name="QUEST3D_PROFESSIONS">
+		Quest3D_Action("ToggleProfessionsMenu", keystate);
+	</Binding>
+	<Binding name="QUEST3D_VISUAL_OPTIONS">
+		Quest3D_Action("ToggleVisualOptions", keystate);
+	</Binding>
+	<Binding name="QUEST3D_VIDEO_OPTIONS">
+		Quest3D_Action("ToggleClientVideoOptions", keystate);
+	</Binding>
+	<Binding name="QUEST3D_FULLSCREEN">
+		Quest3D_Action("ToggleFullscreen", keystate);
+	</Binding>
+	<Binding name="QUEST3D_KEYBINDINGS">
+		if KeyBindingFrame then if KeyBindingFrame:IsShown() then HideUIPanel(KeyBindingFrame) else KeyBindingFrame.mode = 1; ShowUIPanel(KeyBindingFrame) end end
+	</Binding>
+	<Binding name="QUEST3D_HELP">
+		Quest3D_Action("ToggleHelpPanel", keystate);
+	</Binding>
+	<Binding name="QUEST3D_INSPECT">
+		Quest3D_Action("InspectTarget", keystate);
+	</Binding>
+	<Binding name="QUEST3D_TRADE">
+		Quest3D_Action("TradeWithTarget", keystate);
+	</Binding>
+	<Binding name="QUEST3D_RELEASE_SPIRIT">
+		Quest3D_Action("ReleaseSpiritOrResurrect", keystate);
+	</Binding>
+	<Binding name="QUEST3D_LOGOUT">
+		Quest3D_Action("LogoutToCharSelect", keystate);
+	</Binding>
+	<Binding name="QUEST3D_TELEPORT">
+		Quest3D_Action("ToggleTeleportMenu", keystate);
+	</Binding>
+	<Binding name="QUEST3D_BANK">
+		Quest3D_Action("ToggleBankPanel", keystate);
+	</Binding>
+	<Binding name="QUEST3D_MERCHANT">
+		Quest3D_Action("ToggleMerchantPanel", keystate);
+	</Binding>
+	<Binding name="QUEST3D_AUCTION">
+		Quest3D_Action("ToggleAuctionPanel", keystate);
+	</Binding>
+	<Binding name="QUEST3D_TAXI">
+		Quest3D_Action("ToggleTaxiPanel", keystate);
+	</Binding>
+	<Binding name="QUEST3D_MAIL">
+		Quest3D_Action("ToggleMailPanel", keystate);
+	</Binding>
+	<Binding name="QUEST3D_RECORD">
+		Quest3D_Action("ToggleRecording", keystate);
+	</Binding>
+	<Binding name="QUEST3D_PROFILER">
+		Quest3D_Action("ToggleProfiler", keystate);
+	</Binding>
+	<Binding name="QUEST3D_REPLAY_PAUSE">
+		Quest3D_Action("ReplayPause", keystate);
+	</Binding>
+	<Binding name="QUEST3D_REPLAY_FASTER">
+		Quest3D_Action("ReplayFaster", keystate);
+	</Binding>
+	<Binding name="QUEST3D_REPLAY_SLOWER">
+		Quest3D_Action("ReplaySlower", keystate);
+	</Binding>
+	<Binding name="QUEST3D_REPLAY_FORWARD">
+		Quest3D_Action("ReplayForward", keystate);
+	</Binding>
+	<Binding name="QUEST3D_REPLAY_BACK">
+		Quest3D_Action("ReplayBack", keystate);
+	</Binding>
+	<Binding name="QUEST3D_REPLAY_RESTART">
+		Quest3D_Action("ReplayRestart", keystate);
+	</Binding>
+	<!-- TSK-1032 : armurerie plein ecran (addon Quest3D_Armory). -->
+	<Binding name="QUEST3D_ARMORY">
+		Quest3D_Action("ToggleArmory", keystate);
+	</Binding>
+</Bindings>

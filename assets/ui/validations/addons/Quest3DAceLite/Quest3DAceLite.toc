@@ -1,0 +1,10 @@
+## Interface: 30300
+## Title: Lib: Quest3DAceLite
+## Notes: Bibliotheques AceAddon-3.0, AceEvent-3.0, AceConsole-3.0, AceDB-3.0 et AceHook-3.0 reduites a ce que les addons courants en appellent, avec les memes noms et la meme mecanique (mixins par metatable, LibStub, CallbackHandler).
+## Dependencies: LibStub, CallbackHandler-1.0
+## X-Category: Library
+AceAddon-3.0.lua
+AceEvent-3.0.lua
+AceConsole-3.0.lua
+AceDB-3.0.lua
+AceHook-3.0.lua

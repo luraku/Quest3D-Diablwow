@@ -1,0 +1,9 @@
+## Interface: 30300
+## Title: Quest3D TooltipPlus
+## Notes: Addon type « infobulle » : enrichit GameTooltip (classe coloree, cible de la cible, id d'objet), par HookScript et hooksecurefunc, avec un module Ace et des options via AceDB.
+## Author: Quest3D
+## Version: 1.0
+## Dependencies: LibStub, CallbackHandler-1.0, Quest3DAceLite
+## SavedVariables: Quest3DTooltipPlusDB
+## X-Category: Tooltip
+core.lua

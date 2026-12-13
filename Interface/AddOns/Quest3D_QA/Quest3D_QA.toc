@@ -1,0 +1,7 @@
+## Interface: 30300
+## Title: Quest3D QA
+## Notes: Validation humaine de tickets en jeu, activee uniquement avec --qa
+## Author: Quest3D
+## Version: 1.0.0
+
+Quest3D_QA.lua

@@ -1,0 +1,10 @@
+[package]
+name = "quest3d-monde"
+version = "0.1.0"
+edition = "2021"
+description = "TSK-1426 : types partages du monde (TerrainMaterial, WorldDataSource, WorldTile, Placement...), communs au chargement natif et au backend bake."
+
+[dependencies]
+bevy = "0.20"
+avian3d = "0.8"
+serde = { version = "1", features = ["derive"] }

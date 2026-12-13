@@ -1,0 +1,13 @@
+[package]
+name = "quest3d-relais"
+version = "0.1.0"
+edition = "2021"
+description = "TSK-1202 : relais WebSocket <-> TCP pour le client Quest3D dans le navigateur (mode connecte)"
+
+[dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "io-util", "sync", "time", "fs"] }
+tokio-tungstenite = "0.26"
+futures-util = { version = "0.3", default-features = false, features = ["sink", "std"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "io-util", "time"] }

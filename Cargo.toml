@@ -1,0 +1,165 @@
+[package]
+name = "quest3d"
+version = "0.8.1"
+edition = "2021"
+
+[workspace]
+members = [
+    "quest3d-assets",
+    "quest3d-net-core",
+    "quest3d-donnees-modernes",
+    "quest3d-net",
+    "quest3d-mpq",
+    # TSK-1425 : decodeurs de formats (ADT, M2, WMO, BLP, DBC, DB2...), separes de l'archive MPQ.
+    "quest3d-formats",
+    "quest3d-bake",
+    # TSK-1426 : types partages du monde (TerrainMaterial, WorldDataSource, WorldTile...), hors du backend bake.
+    "quest3d-monde",
+    "quest3d-casc",
+    "quest3d-char",
+    "quest3d-world",
+    "quest3d-anim",
+    "quest3d-combat",
+    "quest3d-vfx",
+    "quest3d-lua",
+    "quest3d-gui",
+    # TSK-991 (decision du 2026-12-02 « multi c'est a part ») : multi-joueur local (ecran partage), hors des crates communs.
+    "quest3d-multi",
+    # TSK-1439 (DEC-050) : vue du dessus facon Diablo, hors des crates communs.
+    "quest3d-vue-dessus",
+    "quest3d-features",
+    "quest3d-socle",
+    "quest3d-serveur",
+    "quest3d-launcher",
+    # TSK-1202 : relais WebSocket <-> TCP du client web.
+    "quest3d-relais",
+    "quest3d-plateforme",
+]
+
+[dependencies]
+# TSK-1202 : fichiers, environnement et horloge du bureau (std) ou du navigateur.
+quest3d-plateforme = { path = "quest3d-plateforme" }
+quest3d-lua = { path = "quest3d-lua", default-features = false }
+quest3d-gui = { path = "quest3d-gui" }
+# TSK-991 : multi-joueur local (ecran partage), crate dedie.
+quest3d-multi = { path = "quest3d-multi" }
+# TSK-1439 : vue du dessus facon Diablo, crate dedie.
+quest3d-vue-dessus = { path = "quest3d-vue-dessus" }
+quest3d-features = { path = "quest3d-features" }
+quest3d-socle = { path = "quest3d-socle" }
+# TSK-1160 : DeviceType et Backend de la carte (deja tire par Bevy, non reexporte).
+wgpu-types = "30"
+quest3d-net = { path = "quest3d-net" }
+# TSK-1050 : `--solo` heberge le monde dans le client.
+quest3d-serveur = { path = "quest3d-serveur" }
+# TSK-1276 : donnees d'un client moderne (CASC) derriere quest3d_mpq::SourceModerne.
+# TSK-1307 : socle CASC commun (personnages HD de Forever, CASC derriere les MPQ en WotLK).
+quest3d-donnees-modernes = { path = "quest3d-donnees-modernes" }
+quest3d-mpq = { path = "quest3d-mpq" }
+# TSK-1425 : decodeurs de formats.
+quest3d-formats = { path = "quest3d-formats" }
+# TSK-1009 : diagnostic des assets derives du client au demarrage.
+quest3d-assets = { path = "quest3d-assets" }
+quest3d-char = { path = "quest3d-char" }
+quest3d-world = { path = "quest3d-world" }
+quest3d-anim = { path = "quest3d-anim" }
+# TSK-1426 : reliquat du backend bake (BakeDataSource, mode DataSource::Bake).
+quest3d-bake = { path = "quest3d-bake" }
+# TSK-1426 : types partages du monde (materiau du terrain, tuiles, placements).
+quest3d-monde = { path = "quest3d-monde" }
+quest3d-casc = { path = "quest3d-casc" }
+quest3d-combat = { path = "quest3d-combat" }
+quest3d-vfx = { path = "quest3d-vfx" }
+# TSK-1002 : `android-game-activity` ne pese que sur la cible Android (entree `src/lib.rs`).
+bevy = { version = "0.20", features = ["serialize", "wav", "mp3", "vorbis", "jpeg", "sysinfo_plugin", "tonemapping_luts", "android-game-activity"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+avian3d = "0.8"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# TSK-984 suite : types de rodio (decodeur, filtre passe-bas) pour la source audio filtree sous l'eau.
+rodio_bevy = { package = "rodio", version = "0.22", default-features = false }
+bevy_hanabi = "0.20"
+sha1 = "0.11.0"
+sha2 = "0.10.9"
+rand = "0.10.2"
+num-bigint = "0.4"
+num-traits = "0.2"
+dirs = "5"
+flate2 = "1"
+# TSK-987 : diffusion RTMP (Twitch) et encodage H.264 logiciel ; TSK-1002 : feature `direct`.
+rml_rtmp = { version = "0.8", optional = true }
+openh264 = { version = "0.9", optional = true }
+bytes = { version = "1", optional = true }
+# Son du direct : capture cpal ; AAC-LC par l'encodeur natif de ffmpeg (processus a part, TSK-1428 :
+# remplace fdk-aac, incompatible AGPL-3.0) ; chat Twitch : rustls.
+cpal = { version = "0.17", optional = true }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12", "logging"], optional = true }
+webpki-roots = { version = "1", optional = true }
+# TSK-978 : service de traduction (HTTP) ; TSK-1002 : feature `traduction`.
+ureq = { version = "2", features = ["tls", "json"], optional = true }
+rusqlite = { version = "0.39", features = ["bundled"] }
+rodio = { version = "0.19.0", default-features = false, features = ["wav", "symphonia-mp3", "vorbis"] }
+
+# TSK-825 : correctif local de bevy_hanabi 0.20.0 (TSK-1018 D2) (unwrap sur une entite de rendu detruite) ; voir vendor/bevy_hanabi/QUEST3D-PATCH.md
+
+# TSK-1170 : encodeur BC1/BC3 (ISPC d'Intel) des peaux composees ; precompile pour macOS, Linux et
+# Windows, pas pour Android (le telephone garde le RGBA8).
+# TSK-1202 : navigateur (wasm32-unknown-unknown) : alea du systeme par l'API web.
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+getrandom_02 = { package = "getrandom", version = "0.2", features = ["js"] }
+getrandom_03 = { package = "getrandom", version = "0.3", features = ["wasm_js"] }
+getrandom_04 = { package = "getrandom", version = "0.4", features = ["wasm_js"] }
+# TSK-1202 : connexion au serveur par le relais WebSocket, en tache du navigateur.
+wasm-bindgen-futures = "0.4"
+# TSK-1202 : `quest3d_demarrer`, appele par la page.
+wasm-bindgen = "0.2"
+# TSK-1202 : WebGPU dans le navigateur. Sans elle, Bevy prend WebGL2, sans compute shaders : les
+# particules (Hanabi) echouent a la validation et l'application se ferme (ecran noir, premier essai Chrome).
+bevy = { version = "0.20", features = ["webgpu"] }
+# d'alea qu'avec `wasm32_unknown_unknown_js` et rustls-pki-types n'a d'horloge (`UnixTime::now`) qu'avec
+ring = { version = "0.17", features = ["wasm32_unknown_unknown_js"] }
+rustls-pki-types = { version = "1", features = ["web"] }
+
+[target.'cfg(not(any(target_os = "android", target_arch = "wasm32")))'.dependencies]
+ctt-intel-texture-compressor = "0.6"
+
+# TSK-782 : validation des shaders WESL du depot dans les tests sans fenetre (meme naga que wgpu).
+[dev-dependencies]
+naga = { version = "30", features = ["wgsl-in"] }
+
+[features]
+default = ["direct", "traduction"]
+# WotLK seul : c'est la forme publiee (DEC-045). Le protocole reste choisi a l'execution quand elle est active.
+# TSK-964 : rechargement des shaders WGSL du depot (QUEST3D_SHADERS_WATCH=1).
+shaders_watch = ["bevy/file_watcher"]
+# TSK-1440 : chronometre de chaque systeme Bevy (spans `bevy/trace`), journalise par `profil_rendu`
+# avec `QUEST3D_PROFIL_SYSTEMES=1`. Construction de diagnostic seulement (cout des spans).
+profil-systemes = ["bevy/trace"]
+# TSK-1002 : ce que le telephone ne peut pas faire. `direct` : diffusion Twitch (RTMP, H.264, AAC,
+# micro, chat TLS) ; `traduction` : service HTTP de traduction. Un build mobile se fait avec
+direct = ["dep:rml_rtmp", "dep:openh264", "dep:bytes", "dep:cpal", "dep:rustls", "dep:webpki-roots"]
+traduction = ["dep:ureq"]
+mobile = []
+# TSK-1165 : ordre des systemes melange par graine (QUEST3D_ORDRE_ALEATOIRE), pour les sessions de debug.
+ordre-aleatoire = ["bevy/debug"]
+# TSK-1160 : variantes PC (socle-graphique.md) ; vides tant que Solari (TSK-1167) et DLSS (TSK-1168) ne sont pas branches.
+rt = ["bevy/bevy_solari"]
+# Variante pc-rt-dlss : DLSS_SDK et VULKAN_SDK requis a la compilation (Windows/Linux). Cargo.lock garde
+# prettyplease en 0.2 : la 0.3 tire syn 3 et casse bindgen 0.73 (build de dlss_wgpu).
+dlss = ["rt", "bevy/dlss"]
+# TSK-1169 : meshlets de Bevy (banc examples/banc_herbe.rs) ; Vulkan ou Metal, carte a atomiques 64 bits.
+meshlets = ["bevy/meshlet", "bevy/meshlet_processor"]
+
+# TSK-1002 : la bibliotheque partagee de l'APK (`android_main`), vide hors Android (`src/lib.rs`).
+[lib]
+crate-type = ["cdylib"]
+path = "src/lib.rs"
+
+[patch.crates-io]
+bevy_hanabi = { path = "vendor/bevy_hanabi" }
+# TSK-1201 : Lua 5.1 aussi pour wasm32-unknown-unknown (libc minimale) ; autres cibles inchangees.
+lua-src = { path = "vendor/lua-src" }
+
+[[example]]
+name = "banc_herbe"
+required-features = ["meshlets"]

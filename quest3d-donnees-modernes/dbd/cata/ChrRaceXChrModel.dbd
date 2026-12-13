@@ -1,0 +1,13 @@
+COLUMNS
+int ID
+int<ChrRaces::ID> ChrRacesID
+int<ChrModel::ID> ChrModelID
+int Sex
+int AllowedTransmogSlots
+
+BUILD 4.4.2.60895
+$noninline,id$ID<32>
+$relation$ChrRacesID<8>
+ChrModelID<32>
+Sex<8>
+AllowedTransmogSlots<32>

@@ -1,0 +1,6 @@
+## Interface: 30300
+## Title: Lib: CallbackHandler-1.0
+## Notes: Gestionnaire de rappels des bibliotheques Ace (meme API que l'original : RegisterCallback, UnregisterCallback, UnregisterAllCallbacks, Fire).
+## Dependencies: LibStub
+## X-Category: Library
+CallbackHandler-1.0.lua

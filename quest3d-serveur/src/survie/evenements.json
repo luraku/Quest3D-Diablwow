@@ -1,0 +1,16 @@
+{
+  "defaut": [
+    { "a": 60, "type": "nuee", "nombre": 16, "toutes_les": 150, "texte": "Ils arrivent de partout !" },
+    { "a": 120, "type": "meute", "nombre": 8, "toutes_les": 180 },
+    { "a": 180, "type": "boss" },
+    { "a": 240, "type": "gardien", "toutes_les": 240 },
+    { "a": 300, "type": "ruee", "nombre": 12, "toutes_les": 200 },
+    { "a": 360, "type": "boss" },
+    { "a": 420, "type": "aimant", "toutes_les": 300, "texte": "Le butin vient a vous." },
+    { "a": 480, "type": "mur", "nombre": 16, "toutes_les": 240, "texte": "Un front avance !" },
+    { "a": 540, "type": "boss" },
+    { "a": 720, "type": "boss" },
+    { "a": 880, "type": "banniere", "texte": "Le boss final approche..." },
+    { "a": 900, "type": "boss", "final": true }
+  ]
+}

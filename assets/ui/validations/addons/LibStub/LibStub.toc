@@ -1,0 +1,5 @@
+## Interface: 30300
+## Title: Lib: LibStub
+## Notes: Bibliotheque de versionnage des bibliotheques (domaine public, telle que distribuee avec les addons 3.3.5a).
+## X-Category: Library
+LibStub.lua

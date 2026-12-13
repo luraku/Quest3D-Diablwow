@@ -1,0 +1,15 @@
+[package]
+name = "quest3d-combat"
+version = "0.1.0"
+edition = "2021"
+description = "Logique métier du combat physique et magique WoW 3.3.5a (cooldowns, sorts, totems, formules, CC) agnostique du moteur de rendu (0% Bevy)"
+
+[dependencies]
+# TSK-1202 : fichiers, environnement et horloge du bureau (std) ou du navigateur.
+quest3d-plateforme = { path = "../quest3d-plateforme" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+glam = "0.33"
+
+[dev-dependencies]
+

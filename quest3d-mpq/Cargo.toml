@@ -1,0 +1,16 @@
+[package]
+name = "quest3d-mpq"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+flate2 = "1"
+# TSK-1202 : fichiers et environnement du bureau ou du navigateur.
+quest3d-plateforme = { path = "../quest3d-plateforme" }
+# TSK-1425 : BLP (TGA et pack de textures convertis en BLP) ; decodeurs utilises par les tests.
+quest3d-formats = { path = "../quest3d-formats" }
+# TSK-969 : PNG des packs de textures.
+image = { version = "0.25", default-features = false, features = ["png", "tga"] }
+
+[target.'cfg(not(target_arch = "wasm32"))'.dependencies]
+memmap2 = "0.9"

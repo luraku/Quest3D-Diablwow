@@ -1,0 +1,13 @@
+[package]
+name = "quest3d-char"
+version = "0.1.0"
+edition = "2021"
+description = "Logique de composition d'atlas et de géosets de personnages WoW 3.3.5a agnostique de moteur de rendu"
+
+[dependencies]
+quest3d-mpq = { path = "../quest3d-mpq" }
+# TSK-1425 : decodeurs de formats.
+quest3d-formats = { path = "../quest3d-formats" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
