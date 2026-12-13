@@ -2,7 +2,7 @@
   <img src="assets/ui/fond_connexion.png" alt="Quest3D-Diablwow" width="100%" />
 </p>
 
-<h1 align="center">Quest3D-Diablwow</h1>
+<h1 align="center">Quest3D-Diablwow <a href="https://buymeacoffee.com/luraku"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="36" align="center" /></a></h1>
 
 <p align="center">
   <b>Un client World of Warcraft 3.3.5a (Wrath of the Lich King) écrit en Rust avec le moteur Bevy, avec une vue du dessus façon Diablo, le jeu à deux sur un écran et un mode survie.</b>
@@ -132,5 +132,7 @@ Quest3D assemble des briques libres existantes ; sans elles, rien de tout ceci n
   (aucun code n'en est repris) ;
 - **Traduction** : [LibreTranslate](https://libretranslate.com) et les services compatibles ;
 - et à toutes celles et ceux qui testent, signalent et soutiennent le projet.
+
+<p align="center"><a href="https://buymeacoffee.com/luraku"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="48" /></a></p>
 
 <p align="center"><sub>World of Warcraft est une marque de Blizzard Entertainment, Inc. Quest3D-Diablwow n'est pas affilié à Blizzard Entertainment.</sub></p>
