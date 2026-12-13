@@ -5,6 +5,12 @@
 <h1 align="center">Quest3D-Diablwow <a href="https://buymeacoffee.com/luraku"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="36" align="center" /></a> <a href="https://www.patreon.com/luraku"><img src="https://img.shields.io/badge/Patreon-luraku-F96854?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon" height="36" align="center" /></a></h1>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/statut-IN%20PROGRESS-orange?style=for-the-badge" alt="Statut : en cours de développement" height="28" />
+  <a href="https://www.anthropic.com/claude"><img src="https://img.shields.io/badge/Proudly%20made%20with-Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Proudly made with Claude" height="28" /></a>
+  <img src="https://img.shields.io/badge/licence-AGPL--3.0-blue?style=for-the-badge" alt="Licence AGPL-3.0" height="28" />
+</p>
+
+<p align="center">
   <b>Un client World of Warcraft 3.3.5a (Wrath of the Lich King) écrit en Rust avec le moteur Bevy, avec une vue du dessus façon Diablo, le jeu à deux sur un écran et un mode survie.</b>
 </p>
 
@@ -17,6 +23,11 @@
   <a href="docs/guides/web.md">Web</a> ·
   <a href="docs/guides/direct.md">Direct Twitch</a>
 </p>
+
+> [!NOTE]
+> **Projet développé avec l'aide d'une intelligence artificielle.** Le code et la documentation de Quest3D ont
+> été écrits en collaboration avec Claude (Anthropic), sous la direction et la relecture de l'auteur. Le
+> projet est **en cours de développement** : attendez-vous à des manques et à des bugs.
 
 > [!IMPORTANT]
 > **Il vous faut votre propre client World of Warcraft 3.3.5a** (build 12340), obtenu légalement. Ce dépôt ne
